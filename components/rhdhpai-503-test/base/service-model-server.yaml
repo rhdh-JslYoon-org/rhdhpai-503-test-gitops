@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    app.kubernetes.io/instance: rhdhpai-503-test-model-server
+    app.kubernetes.io/managed-by: kustomize
+    app.kubernetes.io/name: rhdhpai-503-test-model-server
+  name: rhdhpai-503-test-model-server
+spec:
+  ports:
+    - port: 8001
+      protocol: TCP
+      targetPort: 8001
+  selector:
+    app.kubernetes.io/instance: rhdhpai-503-test-model-server
